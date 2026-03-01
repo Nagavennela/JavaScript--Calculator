@@ -7,7 +7,7 @@ A simple calculator built using HTML and JavaScript.
 - Subtract two numbers
 
 ## Live Demo
-(put your GitHub Pages link here)
+https://nagavennela.github.io/JavaScript--Calculator/
 
 ## Technologies Used
 - HTML
