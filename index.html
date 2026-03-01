@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+</head>
+<body>
+  <h2>Calculator</h2>
+
+  <input type="number" id="a" placeholder="First number">
+  <input type="number" id="b" placeholder="Second number">
+  <br><br>
+
+  <button onclick="add()">Add</button>
+  <button onclick="subtract()">Subtract</button>
+
+  <p id="result"></p>
+
+  <script>
+    function add() {
+      let x = Number(document.getElementById("a").value);
+      let y = Number(document.getElementById("b").value);
+      document.getElementById("result").innerText = "Result: " + (x + y);
+    }
+
+    function subtract() {
+      let x = Number(document.getElementById("a").value);
+      let y = Number(document.getElementById("b").value);
+      document.getElementById("result").innerText = "Result: " + (x - y);
+    }
+  </script>
+</body>
+    </html>
